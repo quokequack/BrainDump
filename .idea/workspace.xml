@@ -4,10 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="e87ad126-bd15-4baa-bb97-9429b989a099" name="Changes" comment="feat: reorganizacao dos slides de ihc">
-      <change afterPath="$PROJECT_DIR$/src/views/college/5p/tabd/apresentacao-tabd.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/content.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/content.ts" afterDir="false" />
-    </list>
+    <list default="true" id="e87ad126-bd15-4baa-bb97-9429b989a099" name="Changes" comment="feat: apresentacao de consultas analiticas tabd" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -41,6 +38,65 @@
   <component name="McpProjectServerCommands">
     <commands />
     <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0013904203798218" />
+      <entry key="MS500" value="1.4648274729320292" />
+      <entry key="S2" value="3.7132287679359286" />
+      <entry key="S5" value="5.29518433161209" />
+      <entry key="S10" value="6.061385838933545" />
+      <entry key="S30" value="6.665373999347328" />
+      <entry key="S60" value="6.829785242130218" />
+      <entry key="M2" value="6.914152663261758" />
+      <entry key="M5" value="6.965481580118262" />
+      <entry key="M10" value="6.982710716351103" />
+      <entry key="M15" value="6.988467115982533" />
+      <entry key="M30" value="6.994230207558725" />
+      <entry key="H1" value="6.997114265613194" />
+      <entry key="H2" value="6.998556923195257" />
+      <entry key="H4" value="6.999278409186065" />
+      <entry key="D1" value="6.9998797275842195" />
+      <entry key="W1" value="6.999982818048019" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.967261018992918" />
+      <entry key="MS500" value="1.4360953807570331" />
+      <entry key="S2" value="3.543560896911541" />
+      <entry key="S5" value="5.1533861625609205" />
+      <entry key="S10" value="5.970388928515858" />
+      <entry key="S30" value="6.629514760304726" />
+      <entry key="S60" value="6.811087105164396" />
+      <entry key="M2" value="6.9046051586682875" />
+      <entry key="M5" value="6.9616141247757595" />
+      <entry key="M10" value="6.980768843107507" />
+      <entry key="M15" value="6.987170718475546" />
+      <entry key="M30" value="6.993581099825388" />
+      <entry key="H1" value="6.996789484256099" />
+      <entry key="H2" value="6.998394475613393" />
+      <entry key="H4" value="6.999197171165464" />
+      <entry key="D1" value="6.999866185937449" />
+      <entry key="W1" value="6.99998088347864" />
+    </decayedShown>
   </component>
   <component name="PackageJsonUpdateNotifier">
     <dismissed value="$PROJECT_DIR$/package.json" />
@@ -119,7 +175,7 @@
       <workItem from="1783953201474" duration="1463000" />
       <workItem from="1783968135601" duration="1653000" />
       <workItem from="1793046567601" duration="183000" />
-      <workItem from="1794785235873" duration="352000" />
+      <workItem from="1794785235873" duration="568000" />
     </task>
     <task id="LOCAL-00001" summary="feat: skills e slide de gestao">
       <option name="closed" value="true" />
@@ -153,7 +209,15 @@
       <option name="project" value="LOCAL" />
       <updated>1782941720706</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="feat: apresentacao de consultas analiticas tabd">
+      <option name="closed" value="true" />
+      <created>1794785782649</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1794785782649</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -163,6 +227,7 @@
     <MESSAGE value="feat: skills e slide de gestao" />
     <MESSAGE value="feat: nova materia direito digital" />
     <MESSAGE value="feat: reorganizacao dos slides de ihc" />
-    <option name="LAST_COMMIT_MESSAGE" value="feat: reorganizacao dos slides de ihc" />
+    <MESSAGE value="feat: apresentacao de consultas analiticas tabd" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat: apresentacao de consultas analiticas tabd" />
   </component>
 </project>
